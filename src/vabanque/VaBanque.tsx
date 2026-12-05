@@ -329,7 +329,7 @@ function Hero({ view, leverage, start, now, error }: { view: View; leverage: num
       <b>Dlaczego?</b> Przy dźwigni {leverage}× własny wkład to 1/{leverage} nominału ({pct(1 / leverage, 2, false)}),
       więc każdy 1% ruchu SOL to {num(leverage, 0)}% marginu.{' '}
       {p.liqPrice > 0
-        ? `Giełda zamyka pozycję, gdy z marginu zostaje już tylko depozyt podtrzymujący (${pct(MMR, 1, false)} nominału), czyli tu przy spadku SOL o ${pct(1 - p.liqPrice / entry, 2, false)}, do ${price(p.liqPrice)}.`
+        ? `Giełda zamyka pozycję, gdy z marginu zostaje już tylko depozyt podtrzymujący (${pct(MMR, 1, false)} nominału), czyli tu przy spadku SOL o ${pct(1 - p.liqPrice / entry, 2, false)} od ceny wejścia, do ${price(p.liqPrice)}.`
         : 'Przy 1× pozycję zlikwidowałby dopiero spadek SOL do zera.'}
     </p>
   )
