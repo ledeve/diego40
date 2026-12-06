@@ -9,14 +9,14 @@ const unitsOf = (id: string): number => {
   return coin.units
 }
 
-/** Default start: 05.12.2026 10:00 Polish time. */
-export const DEFAULT_START = Date.UTC(2026, 11, 5, 9, 0, 0)
+/** Default start: 05.12.2026 16:00 Polish time. */
+export const DEFAULT_START = Date.UTC(2026, 11, 5, 15, 0, 0)
 /** The plan message, 04.12.2026 23:16:55 Polish time (a preset). */
 export const PLAN_START = Date.UTC(2026, 11, 4, 22, 16, 55)
 /** Earliest start: TRUMPUSDT perp is listed on Binance from 18.01.2025. */
 export const MIN_START = Date.UTC(2025, 0, 19)
 
-export const DEFAULT_LEVERAGE = 10
+export const DEFAULT_LEVERAGE = 20
 export const PLAN_LEVERAGE = 30
 export const MAX_LEVERAGE = 100
 export const LEVERAGE_PRESETS = [2, 5, 10, 20, 30, 50, 100]
